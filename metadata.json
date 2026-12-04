@@ -1,0 +1,8 @@
+{
+  "name": "HINENI® — Escola de Missões",
+  "description": "Hineni - Escola de Missões",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
